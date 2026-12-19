@@ -1,0 +1,3054 @@
+{
+  "nodes": [
+    {
+      "id": "L1_N0",
+      "layer": "Layer 1",
+      "neuron": 0,
+      "preferred_digit": 7,
+      "mean_activation": 0.33458389024017376,
+      "max_activation": 4.021009922027588,
+      "inactive": false,
+      "position": {
+        "x": 46.66073256655841,
+        "y": 18.371847891222558,
+        "z": -9.60396101019696
+      }
+    },
+    {
+      "id": "L1_N1",
+      "layer": "Layer 1",
+      "neuron": 1,
+      "preferred_digit": 1,
+      "mean_activation": 0.20623490219004453,
+      "max_activation": 3.6734819412231445,
+      "inactive": false,
+      "position": {
+        "x": -19.323141663344085,
+        "y": -21.554381320039987,
+        "z": -34.20171751076125
+      }
+    },
+    {
+      "id": "L1_N2",
+      "layer": "Layer 1",
+      "neuron": 2,
+      "preferred_digit": 2,
+      "mean_activation": 0.493633689917624,
+      "max_activation": 5.593518257141113,
+      "inactive": false,
+      "position": {
+        "x": -39.09422540521398,
+        "y": 30.29826015396211,
+        "z": -22.26540560133139
+      }
+    },
+    {
+      "id": "L1_N3",
+      "layer": "Layer 1",
+      "neuron": 3,
+      "preferred_digit": 0,
+      "mean_activation": 0.5564084827899933,
+      "max_activation": 6.611704349517822,
+      "inactive": false,
+      "position": {
+        "x": -32.449387670432486,
+        "y": -8.618146527852863,
+        "z": 48.99143618679235
+      }
+    },
+    {
+      "id": "L1_N4",
+      "layer": "Layer 1",
+      "neuron": 4,
+      "preferred_digit": 2,
+      "mean_activation": 0.3799610069952905,
+      "max_activation": 5.301544189453125,
+      "inactive": false,
+      "position": {
+        "x": -29.223434860591798,
+        "y": 26.08317598053113,
+        "z": -33.37412619635612
+      }
+    },
+    {
+      "id": "L1_N5",
+      "layer": "Layer 1",
+      "neuron": 5,
+      "preferred_digit": 3,
+      "mean_activation": 0.40784762920811773,
+      "max_activation": 4.239356517791748,
+      "inactive": false,
+      "position": {
+        "x": -28.78790829844873,
+        "y": 44.872339491510786,
+        "z": -9.371198528776164
+      }
+    },
+    {
+      "id": "L1_N6",
+      "layer": "Layer 1",
+      "neuron": 6,
+      "preferred_digit": 5,
+      "mean_activation": 0.19323713760240935,
+      "max_activation": 5.700615406036377,
+      "inactive": false,
+      "position": {
+        "x": -24.478343854578537,
+        "y": 8.619790648785004,
+        "z": 45.00041185776087
+      }
+    },
+    {
+      "id": "L1_N7",
+      "layer": "Layer 1",
+      "neuron": 7,
+      "preferred_digit": 0,
+      "mean_activation": 0.5047509265714325,
+      "max_activation": 7.658711910247803,
+      "inactive": false,
+      "position": {
+        "x": -4.529735916905706,
+        "y": -18.021850206009788,
+        "z": 72.72080101364575
+      }
+    },
+    {
+      "id": "L1_N8",
+      "layer": "Layer 1",
+      "neuron": 8,
+      "preferred_digit": 1,
+      "mean_activation": 0.6140205521136523,
+      "max_activation": 6.602452278137207,
+      "inactive": false,
+      "position": {
+        "x": 23.976629863706528,
+        "y": 0.9285486944625951,
+        "z": -19.179386757752265
+      }
+    },
+    {
+      "id": "L1_N9",
+      "layer": "Layer 1",
+      "neuron": 9,
+      "preferred_digit": 5,
+      "mean_activation": 1.0186860591173172,
+      "max_activation": 6.389118671417236,
+      "inactive": false,
+      "position": {
+        "x": -30.94584707305427,
+        "y": 33.27902638217651,
+        "z": -16.890255798435884
+      }
+    },
+    {
+      "id": "L1_N10",
+      "layer": "Layer 1",
+      "neuron": 10,
+      "preferred_digit": 6,
+      "mean_activation": 0.5937448866665364,
+      "max_activation": 6.533407211303711,
+      "inactive": false,
+      "position": {
+        "x": -21.8252500241884,
+        "y": -74.67030556317022,
+        "z": -13.868036068757965
+      }
+    },
+    {
+      "id": "L1_N11",
+      "layer": "Layer 1",
+      "neuron": 11,
+      "preferred_digit": 3,
+      "mean_activation": 0.22919602929614485,
+      "max_activation": 3.904036283493042,
+      "inactive": false,
+      "position": {
+        "x": -30.766035754458688,
+        "y": 37.1852170604223,
+        "z": 8.771309634585783
+      }
+    },
+    {
+      "id": "L1_N12",
+      "layer": "Layer 1",
+      "neuron": 12,
+      "preferred_digit": 5,
+      "mean_activation": 0.25496075339615343,
+      "max_activation": 2.8361246585845947,
+      "inactive": false,
+      "position": {
+        "x": -11.835149726410114,
+        "y": -11.116401482133421,
+        "z": 11.804092443963057
+      }
+    },
+    {
+      "id": "L1_N13",
+      "layer": "Layer 1",
+      "neuron": 13,
+      "preferred_digit": 2,
+      "mean_activation": 0.6935316979885101,
+      "max_activation": 6.589424133300781,
+      "inactive": false,
+      "position": {
+        "x": 4.584390079730755,
+        "y": 34.41380549314758,
+        "z": -2.6982555472820784
+      }
+    },
+    {
+      "id": "L1_N14",
+      "layer": "Layer 1",
+      "neuron": 14,
+      "preferred_digit": 3,
+      "mean_activation": 1.1121207781136035,
+      "max_activation": 7.718221187591553,
+      "inactive": false,
+      "position": {
+        "x": -33.269612088478226,
+        "y": 52.90276100844263,
+        "z": -24.915373981117668
+      }
+    },
+    {
+      "id": "L1_N15",
+      "layer": "Layer 1",
+      "neuron": 15,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": -3.1932000875102107,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L1_N16",
+      "layer": "Layer 1",
+      "neuron": 16,
+      "preferred_digit": 5,
+      "mean_activation": 0.6741415126249194,
+      "max_activation": 7.322462558746338,
+      "inactive": false,
+      "position": {
+        "x": -26.41737191996273,
+        "y": 5.307190140036962,
+        "z": 7.296110002193986
+      }
+    },
+    {
+      "id": "L1_N17",
+      "layer": "Layer 1",
+      "neuron": 17,
+      "preferred_digit": 3,
+      "mean_activation": 0.6712435603141784,
+      "max_activation": 6.337217807769775,
+      "inactive": false,
+      "position": {
+        "x": -41.84476697632571,
+        "y": 41.78680569555151,
+        "z": -32.16838026668136
+      }
+    },
+    {
+      "id": "L1_N18",
+      "layer": "Layer 1",
+      "neuron": 18,
+      "preferred_digit": 7,
+      "mean_activation": 1.5265379011631013,
+      "max_activation": 5.681760311126709,
+      "inactive": false,
+      "position": {
+        "x": 33.73426288201725,
+        "y": 38.07515999098927,
+        "z": -50.61618755375721
+      }
+    },
+    {
+      "id": "L1_N19",
+      "layer": "Layer 1",
+      "neuron": 19,
+      "preferred_digit": 4,
+      "mean_activation": 0.332739441934973,
+      "max_activation": 4.414297580718994,
+      "inactive": false,
+      "position": {
+        "x": 17.93138105669602,
+        "y": -37.792220901150124,
+        "z": 7.4455180172826525
+      }
+    },
+    {
+      "id": "L1_N20",
+      "layer": "Layer 1",
+      "neuron": 20,
+      "preferred_digit": 7,
+      "mean_activation": 0.43940394460223614,
+      "max_activation": 3.750595808029175,
+      "inactive": false,
+      "position": {
+        "x": 63.37521415406722,
+        "y": 3.147682393212964,
+        "z": -11.453544707010915
+      }
+    },
+    {
+      "id": "L1_N21",
+      "layer": "Layer 1",
+      "neuron": 21,
+      "preferred_digit": 1,
+      "mean_activation": 0.37529333448037505,
+      "max_activation": 4.895267009735107,
+      "inactive": false,
+      "position": {
+        "x": -15.738730068673858,
+        "y": -2.8004107768143642,
+        "z": -43.44132694084411
+      }
+    },
+    {
+      "id": "L1_N22",
+      "layer": "Layer 1",
+      "neuron": 22,
+      "preferred_digit": 0,
+      "mean_activation": 1.2660380276618526,
+      "max_activation": 12.011673927307129,
+      "inactive": false,
+      "position": {
+        "x": -7.51753955215723,
+        "y": -36.55646311182058,
+        "z": 33.43900452562829
+      }
+    },
+    {
+      "id": "L1_N23",
+      "layer": "Layer 1",
+      "neuron": 23,
+      "preferred_digit": 2,
+      "mean_activation": 0.3309198208618909,
+      "max_activation": 5.346965312957764,
+      "inactive": false,
+      "position": {
+        "x": -14.144144983000713,
+        "y": 25.47656404950531,
+        "z": -29.96792316004333
+      }
+    },
+    {
+      "id": "L1_N24",
+      "layer": "Layer 1",
+      "neuron": 24,
+      "preferred_digit": 1,
+      "mean_activation": 1.3119323164224626,
+      "max_activation": 4.609886646270752,
+      "inactive": false,
+      "position": {
+        "x": 2.828531416452064,
+        "y": 10.877161841002986,
+        "z": -54.712456984013095
+      }
+    },
+    {
+      "id": "L1_N25",
+      "layer": "Layer 1",
+      "neuron": 25,
+      "preferred_digit": 9,
+      "mean_activation": 0.7703837573528289,
+      "max_activation": 4.933753490447998,
+      "inactive": false,
+      "position": {
+        "x": 70.25464995839657,
+        "y": -24.232952015771996,
+        "z": 2.4226867079953385
+      }
+    },
+    {
+      "id": "L1_N26",
+      "layer": "Layer 1",
+      "neuron": 26,
+      "preferred_digit": 4,
+      "mean_activation": 0.3417554277926683,
+      "max_activation": 4.158953666687012,
+      "inactive": false,
+      "position": {
+        "x": 11.293684286153677,
+        "y": -33.68298017637977,
+        "z": 36.548157790640225
+      }
+    },
+    {
+      "id": "L1_N27",
+      "layer": "Layer 1",
+      "neuron": 27,
+      "preferred_digit": 4,
+      "mean_activation": 1.1532426476478577,
+      "max_activation": 5.93516206741333,
+      "inactive": false,
+      "position": {
+        "x": 22.067877719336938,
+        "y": 15.585279634150192,
+        "z": -35.19693168800937
+      }
+    },
+    {
+      "id": "L1_N28",
+      "layer": "Layer 1",
+      "neuron": 28,
+      "preferred_digit": 2,
+      "mean_activation": 0.7897720631211996,
+      "max_activation": 6.259798049926758,
+      "inactive": false,
+      "position": {
+        "x": -40.92672518071253,
+        "y": 34.70228417685648,
+        "z": -46.597775164458035
+      }
+    },
+    {
+      "id": "L1_N29",
+      "layer": "Layer 1",
+      "neuron": 29,
+      "preferred_digit": 4,
+      "mean_activation": 0.21697726040147244,
+      "max_activation": 6.05994176864624,
+      "inactive": false,
+      "position": {
+        "x": 17.0846970530532,
+        "y": -16.27533640620195,
+        "z": 26.524930978079347
+      }
+    },
+    {
+      "id": "L1_N30",
+      "layer": "Layer 1",
+      "neuron": 30,
+      "preferred_digit": 7,
+      "mean_activation": 1.017759327031672,
+      "max_activation": 5.461760520935059,
+      "inactive": false,
+      "position": {
+        "x": 22.434829360934692,
+        "y": 54.12936448144149,
+        "z": 4.5697439167354
+      }
+    },
+    {
+      "id": "L1_N31",
+      "layer": "Layer 1",
+      "neuron": 31,
+      "preferred_digit": 3,
+      "mean_activation": 1.934632557630539,
+      "max_activation": 7.812713623046875,
+      "inactive": false,
+      "position": {
+        "x": -56.74655546064804,
+        "y": 50.943952851599036,
+        "z": -9.272120381897166
+      }
+    },
+    {
+      "id": "L1_N32",
+      "layer": "Layer 1",
+      "neuron": 32,
+      "preferred_digit": 4,
+      "mean_activation": 0.5560608027502895,
+      "max_activation": 4.0069146156311035,
+      "inactive": false,
+      "position": {
+        "x": 58.387910810610634,
+        "y": -13.473229432278881,
+        "z": -15.993552764218913
+      }
+    },
+    {
+      "id": "L1_N33",
+      "layer": "Layer 1",
+      "neuron": 33,
+      "preferred_digit": 7,
+      "mean_activation": 1.0329165905714035,
+      "max_activation": 6.623020172119141,
+      "inactive": false,
+      "position": {
+        "x": 70.8494706262432,
+        "y": -2.6951798477809237,
+        "z": -1.5923355196827595
+      }
+    },
+    {
+      "id": "L1_N34",
+      "layer": "Layer 1",
+      "neuron": 34,
+      "preferred_digit": 9,
+      "mean_activation": 1.0561826899647713,
+      "max_activation": 6.6928486824035645,
+      "inactive": false,
+      "position": {
+        "x": 70.69492133401205,
+        "y": -13.491315768022412,
+        "z": 19.704666874759788
+      }
+    },
+    {
+      "id": "L1_N35",
+      "layer": "Layer 1",
+      "neuron": 35,
+      "preferred_digit": 8,
+      "mean_activation": 0.4652524456381798,
+      "max_activation": 5.366016387939453,
+      "inactive": false,
+      "position": {
+        "x": -26.045665357137274,
+        "y": 6.407689527659915,
+        "z": -12.298229303188355
+      }
+    },
+    {
+      "id": "L1_N36",
+      "layer": "Layer 1",
+      "neuron": 36,
+      "preferred_digit": 0,
+      "mean_activation": 0.9286116898059845,
+      "max_activation": 11.55053424835205,
+      "inactive": false,
+      "position": {
+        "x": -26.516887226807754,
+        "y": -23.977717513696593,
+        "z": 72.5809765516853
+      }
+    },
+    {
+      "id": "L1_N37",
+      "layer": "Layer 1",
+      "neuron": 37,
+      "preferred_digit": 7,
+      "mean_activation": 0.7621716411784292,
+      "max_activation": 6.617013931274414,
+      "inactive": false,
+      "position": {
+        "x": 36.74504631757594,
+        "y": 8.191804910721388,
+        "z": -6.512744314345018
+      }
+    },
+    {
+      "id": "L1_N38",
+      "layer": "Layer 1",
+      "neuron": 38,
+      "preferred_digit": 6,
+      "mean_activation": 0.41574408020824194,
+      "max_activation": 4.657715320587158,
+      "inactive": false,
+      "position": {
+        "x": -39.85858596320659,
+        "y": -30.18502260754406,
+        "z": -26.667978862909088
+      }
+    },
+    {
+      "id": "L1_N39",
+      "layer": "Layer 1",
+      "neuron": 39,
+      "preferred_digit": 6,
+      "mean_activation": 0.883085211366415,
+      "max_activation": 4.469624996185303,
+      "inactive": false,
+      "position": {
+        "x": -37.40713836848819,
+        "y": -32.735311538919596,
+        "z": -35.76062586665039
+      }
+    },
+    {
+      "id": "L1_N40",
+      "layer": "Layer 1",
+      "neuron": 40,
+      "preferred_digit": 4,
+      "mean_activation": 1.7915079414844512,
+      "max_activation": 6.272216320037842,
+      "inactive": false,
+      "position": {
+        "x": 55.462626642381814,
+        "y": 22.828865343228333,
+        "z": -1.476145233715848
+      }
+    },
+    {
+      "id": "L1_N41",
+      "layer": "Layer 1",
+      "neuron": 41,
+      "preferred_digit": 2,
+      "mean_activation": 0.22520511983893812,
+      "max_activation": 5.203182697296143,
+      "inactive": false,
+      "position": {
+        "x": -34.93914418760898,
+        "y": -13.169019167578808,
+        "z": -21.681899010918166
+      }
+    },
+    {
+      "id": "L1_N42",
+      "layer": "Layer 1",
+      "neuron": 42,
+      "preferred_digit": 0,
+      "mean_activation": 0.8554026175290346,
+      "max_activation": 7.10816764831543,
+      "inactive": false,
+      "position": {
+        "x": -34.658029853921754,
+        "y": 11.20591438097816,
+        "z": 74.69318863871328
+      }
+    },
+    {
+      "id": "L1_N43",
+      "layer": "Layer 1",
+      "neuron": 43,
+      "preferred_digit": 5,
+      "mean_activation": 0.21288439370691775,
+      "max_activation": 8.298532485961914,
+      "inactive": false,
+      "position": {
+        "x": -2.2475719130167633,
+        "y": -8.864351528961649,
+        "z": 19.78628896535621
+      }
+    },
+    {
+      "id": "L1_N44",
+      "layer": "Layer 1",
+      "neuron": 44,
+      "preferred_digit": 6,
+      "mean_activation": 0.7395888369530439,
+      "max_activation": 6.490339279174805,
+      "inactive": false,
+      "position": {
+        "x": -20.00924466291772,
+        "y": -68.80134280902358,
+        "z": -37.13812521749292
+      }
+    },
+    {
+      "id": "L1_N45",
+      "layer": "Layer 1",
+      "neuron": 45,
+      "preferred_digit": 4,
+      "mean_activation": 0.2771037884056568,
+      "max_activation": 6.352498531341553,
+      "inactive": false,
+      "position": {
+        "x": 14.572333069560997,
+        "y": -27.244106187542773,
+        "z": -14.680164218034054
+      }
+    },
+    {
+      "id": "L1_N46",
+      "layer": "Layer 1",
+      "neuron": 46,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": -3.1932000875102107,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L1_N47",
+      "layer": "Layer 1",
+      "neuron": 47,
+      "preferred_digit": 6,
+      "mean_activation": 0.42097778990864754,
+      "max_activation": 4.091326713562012,
+      "inactive": false,
+      "position": {
+        "x": -0.7573561272470115,
+        "y": -42.00886566916824,
+        "z": -8.102748587015848
+      }
+    },
+    {
+      "id": "L1_N48",
+      "layer": "Layer 1",
+      "neuron": 48,
+      "preferred_digit": 6,
+      "mean_activation": 0.4841903865337372,
+      "max_activation": 5.183317184448242,
+      "inactive": false,
+      "position": {
+        "x": 6.096473940357104,
+        "y": -27.94506901070837,
+        "z": -38.11777803211965
+      }
+    },
+    {
+      "id": "L1_N49",
+      "layer": "Layer 1",
+      "neuron": 49,
+      "preferred_digit": 0,
+      "mean_activation": 1.000602325797081,
+      "max_activation": 6.232261657714844,
+      "inactive": false,
+      "position": {
+        "x": -39.617669831533014,
+        "y": 3.182784991454605,
+        "z": 39.82381834196882
+      }
+    },
+    {
+      "id": "L1_N50",
+      "layer": "Layer 1",
+      "neuron": 50,
+      "preferred_digit": 6,
+      "mean_activation": 0.7447181664407253,
+      "max_activation": 6.046611309051514,
+      "inactive": false,
+      "position": {
+        "x": -28.40979581253299,
+        "y": -35.1572488232473,
+        "z": 4.869750732416806
+      }
+    },
+    {
+      "id": "L1_N51",
+      "layer": "Layer 1",
+      "neuron": 51,
+      "preferred_digit": 3,
+      "mean_activation": 0.8672605158761144,
+      "max_activation": 6.138800621032715,
+      "inactive": false,
+      "position": {
+        "x": 38.48225090033654,
+        "y": 51.893645128221074,
+        "z": 17.984157937753057
+      }
+    },
+    {
+      "id": "L1_N52",
+      "layer": "Layer 1",
+      "neuron": 52,
+      "preferred_digit": 4,
+      "mean_activation": 0.5382574021816253,
+      "max_activation": 3.760345935821533,
+      "inactive": false,
+      "position": {
+        "x": -10.324418053328264,
+        "y": -20.979277365903535,
+        "z": -19.419094573840372
+      }
+    },
+    {
+      "id": "L1_N53",
+      "layer": "Layer 1",
+      "neuron": 53,
+      "preferred_digit": 4,
+      "mean_activation": 0.4196995351463556,
+      "max_activation": 4.606208801269531,
+      "inactive": false,
+      "position": {
+        "x": 28.669326672404004,
+        "y": -56.97218195364169,
+        "z": -6.785437272010372
+      }
+    },
+    {
+      "id": "L1_N54",
+      "layer": "Layer 1",
+      "neuron": 54,
+      "preferred_digit": 8,
+      "mean_activation": 1.6513623893260956,
+      "max_activation": 6.655091285705566,
+      "inactive": false,
+      "position": {
+        "x": 43.12184144537845,
+        "y": 11.264044029242898,
+        "z": 22.145536133780816
+      }
+    },
+    {
+      "id": "L1_N55",
+      "layer": "Layer 1",
+      "neuron": 55,
+      "preferred_digit": 1,
+      "mean_activation": 0.5271829634904861,
+      "max_activation": 7.125334739685059,
+      "inactive": false,
+      "position": {
+        "x": -17.83951623448657,
+        "y": -18.125577239384008,
+        "z": -28.176380859963064
+      }
+    },
+    {
+      "id": "L1_N56",
+      "layer": "Layer 1",
+      "neuron": 56,
+      "preferred_digit": 0,
+      "mean_activation": 0.43291160454973576,
+      "max_activation": 4.55868673324585,
+      "inactive": false,
+      "position": {
+        "x": -40.77648200644937,
+        "y": -45.25472265467904,
+        "z": 53.271509126319344
+      }
+    },
+    {
+      "id": "L1_N57",
+      "layer": "Layer 1",
+      "neuron": 57,
+      "preferred_digit": 4,
+      "mean_activation": 0.44473949912935495,
+      "max_activation": 6.2721381187438965,
+      "inactive": false,
+      "position": {
+        "x": 47.8462759837792,
+        "y": -33.69797641262236,
+        "z": -8.768544185477772
+      }
+    },
+    {
+      "id": "L1_N58",
+      "layer": "Layer 1",
+      "neuron": 58,
+      "preferred_digit": 9,
+      "mean_activation": 1.0658702492713927,
+      "max_activation": 6.173864841461182,
+      "inactive": false,
+      "position": {
+        "x": 15.410847228515696,
+        "y": -29.924357324506797,
+        "z": -10.881312530338933
+      }
+    },
+    {
+      "id": "L1_N59",
+      "layer": "Layer 1",
+      "neuron": 59,
+      "preferred_digit": 9,
+      "mean_activation": 0.6561184726655483,
+      "max_activation": 4.531656265258789,
+      "inactive": false,
+      "position": {
+        "x": 48.95527160476851,
+        "y": 4.010248194067761,
+        "z": 14.902902247290772
+      }
+    },
+    {
+      "id": "L1_N60",
+      "layer": "Layer 1",
+      "neuron": 60,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": -3.1932000875102107,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L1_N61",
+      "layer": "Layer 1",
+      "neuron": 61,
+      "preferred_digit": 7,
+      "mean_activation": 0.3913244778290391,
+      "max_activation": 6.299716949462891,
+      "inactive": false,
+      "position": {
+        "x": 42.058495910194694,
+        "y": 25.06319455790017,
+        "z": 15.301374926292805
+      }
+    },
+    {
+      "id": "L1_N62",
+      "layer": "Layer 1",
+      "neuron": 62,
+      "preferred_digit": 6,
+      "mean_activation": 0.6643557537347078,
+      "max_activation": 9.966418266296387,
+      "inactive": false,
+      "position": {
+        "x": -21.67922221437798,
+        "y": -70.33305618119807,
+        "z": -19.536382142640367
+      }
+    },
+    {
+      "id": "L1_N63",
+      "layer": "Layer 1",
+      "neuron": 63,
+      "preferred_digit": 2,
+      "mean_activation": 1.1602215074002742,
+      "max_activation": 7.115855693817139,
+      "inactive": false,
+      "position": {
+        "x": -14.415383600831284,
+        "y": 43.72625609136946,
+        "z": -18.33983743900012
+      }
+    },
+    {
+      "id": "L1_N64",
+      "layer": "Layer 1",
+      "neuron": 64,
+      "preferred_digit": 6,
+      "mean_activation": 0.7532616287469864,
+      "max_activation": 7.131805896759033,
+      "inactive": false,
+      "position": {
+        "x": -12.861636032814395,
+        "y": -71.30608615497732,
+        "z": -27.474043461894873
+      }
+    },
+    {
+      "id": "L1_N65",
+      "layer": "Layer 1",
+      "neuron": 65,
+      "preferred_digit": 7,
+      "mean_activation": 0.2166269193170592,
+      "max_activation": 2.8775618076324463,
+      "inactive": false,
+      "position": {
+        "x": 37.76583546779458,
+        "y": 23.04564225201873,
+        "z": -0.8985549093883745
+      }
+    },
+    {
+      "id": "L1_N66",
+      "layer": "Layer 1",
+      "neuron": 66,
+      "preferred_digit": 3,
+      "mean_activation": 0.44289861284196375,
+      "max_activation": 5.99074125289917,
+      "inactive": false,
+      "position": {
+        "x": 12.188593585999117,
+        "y": 41.44649376280037,
+        "z": 8.726150005250318
+      }
+    },
+    {
+      "id": "L1_N67",
+      "layer": "Layer 1",
+      "neuron": 67,
+      "preferred_digit": 0,
+      "mean_activation": 0.5661026254296303,
+      "max_activation": 7.896322727203369,
+      "inactive": false,
+      "position": {
+        "x": -27.89651377396118,
+        "y": -10.882715109999673,
+        "z": 63.56388294196267
+      }
+    },
+    {
+      "id": "L1_N68",
+      "layer": "Layer 1",
+      "neuron": 68,
+      "preferred_digit": 2,
+      "mean_activation": 1.11261919811368,
+      "max_activation": 7.962922096252441,
+      "inactive": false,
+      "position": {
+        "x": -54.21036244016054,
+        "y": -5.035870862633367,
+        "z": -47.27661345145283
+      }
+    },
+    {
+      "id": "L1_N69",
+      "layer": "Layer 1",
+      "neuron": 69,
+      "preferred_digit": 8,
+      "mean_activation": 0.6436444673687219,
+      "max_activation": 4.285103797912598,
+      "inactive": false,
+      "position": {
+        "x": 20.55231671858273,
+        "y": 32.68911151506077,
+        "z": 29.994433733973565
+      }
+    },
+    {
+      "id": "L1_N70",
+      "layer": "Layer 1",
+      "neuron": 70,
+      "preferred_digit": 7,
+      "mean_activation": 0.7368325501680374,
+      "max_activation": 4.44957160949707,
+      "inactive": false,
+      "position": {
+        "x": 28.86254789649339,
+        "y": 20.021542386279357,
+        "z": -14.72297745206134
+      }
+    },
+    {
+      "id": "L1_N71",
+      "layer": "Layer 1",
+      "neuron": 71,
+      "preferred_digit": 3,
+      "mean_activation": 1.845051383972168,
+      "max_activation": 9.57904052734375,
+      "inactive": false,
+      "position": {
+        "x": -52.21280015710627,
+        "y": 54.70814284950765,
+        "z": 1.9036442693465012
+      }
+    },
+    {
+      "id": "L1_N72",
+      "layer": "Layer 1",
+      "neuron": 72,
+      "preferred_digit": 0,
+      "mean_activation": 0.8212607756257058,
+      "max_activation": 7.898685455322266,
+      "inactive": false,
+      "position": {
+        "x": -50.99301740159599,
+        "y": -29.03113568881871,
+        "z": 48.42014720915682
+      }
+    },
+    {
+      "id": "L1_N73",
+      "layer": "Layer 1",
+      "neuron": 73,
+      "preferred_digit": 3,
+      "mean_activation": 0.27444900320842863,
+      "max_activation": 6.149648666381836,
+      "inactive": false,
+      "position": {
+        "x": -39.17500934085793,
+        "y": 26.104789341391125,
+        "z": -21.31305810361431
+      }
+    },
+    {
+      "id": "L1_N74",
+      "layer": "Layer 1",
+      "neuron": 74,
+      "preferred_digit": 9,
+      "mean_activation": 0.5819070652127266,
+      "max_activation": 4.563695907592773,
+      "inactive": false,
+      "position": {
+        "x": 56.71319136252023,
+        "y": -26.90967377384046,
+        "z": -22.14831512515522
+      }
+    },
+    {
+      "id": "L1_N75",
+      "layer": "Layer 1",
+      "neuron": 75,
+      "preferred_digit": 7,
+      "mean_activation": 0.4482039156195242,
+      "max_activation": 3.977821111679077,
+      "inactive": false,
+      "position": {
+        "x": 52.30769666537453,
+        "y": -29.046325964249455,
+        "z": 0.838897798433652
+      }
+    },
+    {
+      "id": "L1_N76",
+      "layer": "Layer 1",
+      "neuron": 76,
+      "preferred_digit": 9,
+      "mean_activation": 1.654604184627533,
+      "max_activation": 5.135306358337402,
+      "inactive": false,
+      "position": {
+        "x": 36.791279621162175,
+        "y": 25.06673369293447,
+        "z": -14.008872018943727
+      }
+    },
+    {
+      "id": "L1_N77",
+      "layer": "Layer 1",
+      "neuron": 77,
+      "preferred_digit": 4,
+      "mean_activation": 0.379574678838253,
+      "max_activation": 4.862651348114014,
+      "inactive": false,
+      "position": {
+        "x": 13.64978078721715,
+        "y": -22.366156350494023,
+        "z": 2.834274608483362
+      }
+    },
+    {
+      "id": "L1_N78",
+      "layer": "Layer 1",
+      "neuron": 78,
+      "preferred_digit": 3,
+      "mean_activation": 0.26325313188135624,
+      "max_activation": 3.5413737297058105,
+      "inactive": false,
+      "position": {
+        "x": -34.476988818377464,
+        "y": 4.658856453853443,
+        "z": 13.511735110595474
+      }
+    },
+    {
+      "id": "L1_N79",
+      "layer": "Layer 1",
+      "neuron": 79,
+      "preferred_digit": 6,
+      "mean_activation": 0.42380601204931734,
+      "max_activation": 6.606240749359131,
+      "inactive": false,
+      "position": {
+        "x": -15.366732640075444,
+        "y": -49.135330670325494,
+        "z": -25.319733406252126
+      }
+    },
+    {
+      "id": "L1_N80",
+      "layer": "Layer 1",
+      "neuron": 80,
+      "preferred_digit": 1,
+      "mean_activation": 0.7834960896521806,
+      "max_activation": 6.4472832679748535,
+      "inactive": false,
+      "position": {
+        "x": -21.12894566578699,
+        "y": 24.51872318936667,
+        "z": -54.20283600933147
+      }
+    },
+    {
+      "id": "L1_N81",
+      "layer": "Layer 1",
+      "neuron": 81,
+      "preferred_digit": 6,
+      "mean_activation": 0.3185665266821161,
+      "max_activation": 3.443131923675537,
+      "inactive": false,
+      "position": {
+        "x": -54.45404130565294,
+        "y": -23.64233877089779,
+        "z": -0.34141717012352185
+      }
+    },
+    {
+      "id": "L1_N82",
+      "layer": "Layer 1",
+      "neuron": 82,
+      "preferred_digit": 3,
+      "mean_activation": 0.5336609534919262,
+      "max_activation": 7.483259677886963,
+      "inactive": false,
+      "position": {
+        "x": -32.7446952148628,
+        "y": 39.81353700161925,
+        "z": 2.64873692347042
+      }
+    },
+    {
+      "id": "L1_N83",
+      "layer": "Layer 1",
+      "neuron": 83,
+      "preferred_digit": 7,
+      "mean_activation": 0.4221893271431327,
+      "max_activation": 4.872848987579346,
+      "inactive": false,
+      "position": {
+        "x": 26.90489300064434,
+        "y": 21.09265828905072,
+        "z": 3.6448333842951026
+      }
+    },
+    {
+      "id": "L1_N84",
+      "layer": "Layer 1",
+      "neuron": 84,
+      "preferred_digit": 7,
+      "mean_activation": 0.24385452456772327,
+      "max_activation": 4.485744476318359,
+      "inactive": false,
+      "position": {
+        "x": 8.524353513908977,
+        "y": -5.620391426832775,
+        "z": 5.2395260605572656
+      }
+    },
+    {
+      "id": "L1_N85",
+      "layer": "Layer 1",
+      "neuron": 85,
+      "preferred_digit": 1,
+      "mean_activation": 0.539136180607602,
+      "max_activation": 6.991950988769531,
+      "inactive": false,
+      "position": {
+        "x": -43.446597364628154,
+        "y": 5.819685892806228,
+        "z": -37.570049558872945
+      }
+    },
+    {
+      "id": "L1_N86",
+      "layer": "Layer 1",
+      "neuron": 86,
+      "preferred_digit": 3,
+      "mean_activation": 0.39964684336446227,
+      "max_activation": 4.629931449890137,
+      "inactive": false,
+      "position": {
+        "x": 0.8986749903805764,
+        "y": 18.06545569287955,
+        "z": -7.508011701801091
+      }
+    },
+    {
+      "id": "L1_N87",
+      "layer": "Layer 1",
+      "neuron": 87,
+      "preferred_digit": 1,
+      "mean_activation": 0.3207415856886655,
+      "max_activation": 4.15548038482666,
+      "inactive": false,
+      "position": {
+        "x": -18.138543520477995,
+        "y": -18.101033510869378,
+        "z": -48.16063894210317
+      }
+    },
+    {
+      "id": "L1_N88",
+      "layer": "Layer 1",
+      "neuron": 88,
+      "preferred_digit": 0,
+      "mean_activation": 1.2559754133224488,
+      "max_activation": 6.505192279815674,
+      "inactive": false,
+      "position": {
+        "x": -23.344948513116517,
+        "y": -17.862570937037216,
+        "z": 36.0595545713766
+      }
+    },
+    {
+      "id": "L1_N89",
+      "layer": "Layer 1",
+      "neuron": 89,
+      "preferred_digit": 7,
+      "mean_activation": 0.6774170197546482,
+      "max_activation": 4.897833824157715,
+      "inactive": false,
+      "position": {
+        "x": 43.80123305384934,
+        "y": 9.238604402112177,
+        "z": 45.91607670274385
+      }
+    },
+    {
+      "id": "L1_N90",
+      "layer": "Layer 1",
+      "neuron": 90,
+      "preferred_digit": 2,
+      "mean_activation": 1.257101482152939,
+      "max_activation": 5.423045635223389,
+      "inactive": false,
+      "position": {
+        "x": -42.5762889135131,
+        "y": -7.934461105266967,
+        "z": -54.29472312671758
+      }
+    },
+    {
+      "id": "L1_N91",
+      "layer": "Layer 1",
+      "neuron": 91,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": -3.1932000875102107,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L1_N92",
+      "layer": "Layer 1",
+      "neuron": 92,
+      "preferred_digit": 6,
+      "mean_activation": 0.4055025454610586,
+      "max_activation": 4.2946014404296875,
+      "inactive": false,
+      "position": {
+        "x": -38.85016590805625,
+        "y": -47.4454273471902,
+        "z": 21.466036212277587
+      }
+    },
+    {
+      "id": "L1_N93",
+      "layer": "Layer 1",
+      "neuron": 93,
+      "preferred_digit": 0,
+      "mean_activation": 0.9819659078493714,
+      "max_activation": 7.867464542388916,
+      "inactive": false,
+      "position": {
+        "x": -59.73818676949327,
+        "y": 13.194375239822458,
+        "z": 46.124216867912494
+      }
+    },
+    {
+      "id": "L1_N94",
+      "layer": "Layer 1",
+      "neuron": 94,
+      "preferred_digit": 1,
+      "mean_activation": 0.4461975634098053,
+      "max_activation": 5.461202144622803,
+      "inactive": false,
+      "position": {
+        "x": -15.761127377705597,
+        "y": 3.0257202072974194,
+        "z": -23.34195829228161
+      }
+    },
+    {
+      "id": "L1_N95",
+      "layer": "Layer 1",
+      "neuron": 95,
+      "preferred_digit": 5,
+      "mean_activation": 0.8198605076642707,
+      "max_activation": 5.999870777130127,
+      "inactive": false,
+      "position": {
+        "x": -40.97688390194614,
+        "y": 41.37904225823845,
+        "z": 52.18822316870049
+      }
+    },
+    {
+      "id": "L1_N96",
+      "layer": "Layer 1",
+      "neuron": 96,
+      "preferred_digit": 6,
+      "mean_activation": 0.7711371958255768,
+      "max_activation": 4.3150200843811035,
+      "inactive": false,
+      "position": {
+        "x": -41.682027897525494,
+        "y": -36.872823703859844,
+        "z": 3.2839224864705763
+      }
+    },
+    {
+      "id": "L1_N97",
+      "layer": "Layer 1",
+      "neuron": 97,
+      "preferred_digit": 7,
+      "mean_activation": 0.521600385196507,
+      "max_activation": 4.946280002593994,
+      "inactive": false,
+      "position": {
+        "x": 75.57972349729647,
+        "y": -6.204478610936348,
+        "z": 16.240800054695864
+      }
+    },
+    {
+      "id": "L1_N98",
+      "layer": "Layer 1",
+      "neuron": 98,
+      "preferred_digit": 2,
+      "mean_activation": 0.3178215691819787,
+      "max_activation": 5.254707336425781,
+      "inactive": false,
+      "position": {
+        "x": -38.661744463740845,
+        "y": -1.0810335387567165,
+        "z": 16.667309676615744
+      }
+    },
+    {
+      "id": "L1_N99",
+      "layer": "Layer 1",
+      "neuron": 99,
+      "preferred_digit": 3,
+      "mean_activation": 0.3720869248732924,
+      "max_activation": 6.1495280265808105,
+      "inactive": false,
+      "position": {
+        "x": -30.896184592624166,
+        "y": 39.08068166065985,
+        "z": 6.18722525002095
+      }
+    },
+    {
+      "id": "L1_N100",
+      "layer": "Layer 1",
+      "neuron": 100,
+      "preferred_digit": 2,
+      "mean_activation": 0.4378285530954599,
+      "max_activation": 7.5342254638671875,
+      "inactive": false,
+      "position": {
+        "x": -36.11554928244622,
+        "y": 22.514303751746766,
+        "z": 1.91664445882495
+      }
+    },
+    {
+      "id": "L1_N101",
+      "layer": "Layer 1",
+      "neuron": 101,
+      "preferred_digit": 4,
+      "mean_activation": 1.1566035747528076,
+      "max_activation": 9.753196716308594,
+      "inactive": false,
+      "position": {
+        "x": 6.360457368702464,
+        "y": -36.06228330312983,
+        "z": 17.644620136628316
+      }
+    },
+    {
+      "id": "L1_N102",
+      "layer": "Layer 1",
+      "neuron": 102,
+      "preferred_digit": 0,
+      "mean_activation": 0.886476318538189,
+      "max_activation": 6.074433326721191,
+      "inactive": false,
+      "position": {
+        "x": -42.163306077288894,
+        "y": 14.954269925842075,
+        "z": 56.43946584390604
+      }
+    },
+    {
+      "id": "L1_N103",
+      "layer": "Layer 1",
+      "neuron": 103,
+      "preferred_digit": 1,
+      "mean_activation": 0.6709715934470296,
+      "max_activation": 4.926394462585449,
+      "inactive": false,
+      "position": {
+        "x": -7.146328947777074,
+        "y": 29.010118312081037,
+        "z": -42.076533363774324
+      }
+    },
+    {
+      "id": "L1_N104",
+      "layer": "Layer 1",
+      "neuron": 104,
+      "preferred_digit": 1,
+      "mean_activation": 1.3370355367660522,
+      "max_activation": 5.822968482971191,
+      "inactive": false,
+      "position": {
+        "x": -0.12209281860817933,
+        "y": 13.603478864659122,
+        "z": -19.98713391733318
+      }
+    },
+    {
+      "id": "L1_N105",
+      "layer": "Layer 1",
+      "neuron": 105,
+      "preferred_digit": 6,
+      "mean_activation": 0.4411023396998644,
+      "max_activation": 5.396090984344482,
+      "inactive": false,
+      "position": {
+        "x": -39.2186117565636,
+        "y": -38.23576828964293,
+        "z": 4.5059940307391235
+      }
+    },
+    {
+      "id": "L1_N106",
+      "layer": "Layer 1",
+      "neuron": 106,
+      "preferred_digit": 7,
+      "mean_activation": 0.41590129184769464,
+      "max_activation": 5.179372310638428,
+      "inactive": false,
+      "position": {
+        "x": 48.149702913233575,
+        "y": 5.360780700675409,
+        "z": 43.270144364190955
+      }
+    },
+    {
+      "id": "L1_N107",
+      "layer": "Layer 1",
+      "neuron": 107,
+      "preferred_digit": 1,
+      "mean_activation": 0.7437061185017229,
+      "max_activation": 6.388158798217773,
+      "inactive": false,
+      "position": {
+        "x": -14.853092181605886,
+        "y": -22.213396528334872,
+        "z": -58.62830532440638
+      }
+    },
+    {
+      "id": "L1_N108",
+      "layer": "Layer 1",
+      "neuron": 108,
+      "preferred_digit": 1,
+      "mean_activation": 0.38536412455141544,
+      "max_activation": 3.802198886871338,
+      "inactive": false,
+      "position": {
+        "x": 18.71640234336209,
+        "y": -19.791375042914616,
+        "z": -34.1771304394534
+      }
+    },
+    {
+      "id": "L1_N109",
+      "layer": "Layer 1",
+      "neuron": 109,
+      "preferred_digit": 9,
+      "mean_activation": 1.1882064573466777,
+      "max_activation": 6.046757221221924,
+      "inactive": false,
+      "position": {
+        "x": 49.02958646205364,
+        "y": 35.850410670984765,
+        "z": -8.734693263681269
+      }
+    },
+    {
+      "id": "L1_N110",
+      "layer": "Layer 1",
+      "neuron": 110,
+      "preferred_digit": 6,
+      "mean_activation": 0.6306463330984116,
+      "max_activation": 5.149805545806885,
+      "inactive": false,
+      "position": {
+        "x": 19.44348159577479,
+        "y": -24.258861156613566,
+        "z": -9.498962916106036
+      }
+    },
+    {
+      "id": "L1_N111",
+      "layer": "Layer 1",
+      "neuron": 111,
+      "preferred_digit": 0,
+      "mean_activation": 0.7653315104544163,
+      "max_activation": 6.100632190704346,
+      "inactive": false,
+      "position": {
+        "x": -14.837954643738813,
+        "y": -26.105436556710213,
+        "z": 59.77060633624793
+      }
+    },
+    {
+      "id": "L1_N112",
+      "layer": "Layer 1",
+      "neuron": 112,
+      "preferred_digit": 2,
+      "mean_activation": 1.187673607468605,
+      "max_activation": 5.249759197235107,
+      "inactive": false,
+      "position": {
+        "x": -12.381948644463359,
+        "y": 57.645004204396486,
+        "z": -31.09744564221367
+      }
+    },
+    {
+      "id": "L1_N113",
+      "layer": "Layer 1",
+      "neuron": 113,
+      "preferred_digit": 7,
+      "mean_activation": 0.8507227938622236,
+      "max_activation": 7.867928504943848,
+      "inactive": false,
+      "position": {
+        "x": 42.58119928734241,
+        "y": 41.52036415490781,
+        "z": 17.875844133221605
+      }
+    },
+    {
+      "id": "L1_N114",
+      "layer": "Layer 1",
+      "neuron": 114,
+      "preferred_digit": 1,
+      "mean_activation": 0.1865767833776772,
+      "max_activation": 4.341575622558594,
+      "inactive": false,
+      "position": {
+        "x": -9.31846743682394,
+        "y": 0.5539400660699514,
+        "z": -36.00959234130929
+      }
+    },
+    {
+      "id": "L1_N115",
+      "layer": "Layer 1",
+      "neuron": 115,
+      "preferred_digit": 4,
+      "mean_activation": 1.0200095370411872,
+      "max_activation": 6.95314884185791,
+      "inactive": false,
+      "position": {
+        "x": 31.025614764051447,
+        "y": -48.95689853529238,
+        "z": -11.631431649935259
+      }
+    },
+    {
+      "id": "L1_N116",
+      "layer": "Layer 1",
+      "neuron": 116,
+      "preferred_digit": 2,
+      "mean_activation": 0.654323217831552,
+      "max_activation": 8.884883880615234,
+      "inactive": false,
+      "position": {
+        "x": -42.082804758831415,
+        "y": -48.705344287980886,
+        "z": 1.183099223816987
+      }
+    },
+    {
+      "id": "L1_N117",
+      "layer": "Layer 1",
+      "neuron": 117,
+      "preferred_digit": 8,
+      "mean_activation": 1.6959149926900863,
+      "max_activation": 8.254098892211914,
+      "inactive": false,
+      "position": {
+        "x": -64.672488346421,
+        "y": 35.78212920325985,
+        "z": 19.633085087355177
+      }
+    },
+    {
+      "id": "L1_N118",
+      "layer": "Layer 1",
+      "neuron": 118,
+      "preferred_digit": 4,
+      "mean_activation": 0.30999577417969704,
+      "max_activation": 4.131044864654541,
+      "inactive": false,
+      "position": {
+        "x": 50.12837153133507,
+        "y": -17.147839168020855,
+        "z": 2.5702003792844463
+      }
+    },
+    {
+      "id": "L1_N119",
+      "layer": "Layer 1",
+      "neuron": 119,
+      "preferred_digit": 8,
+      "mean_activation": 0.4804090247489512,
+      "max_activation": 4.584680557250977,
+      "inactive": false,
+      "position": {
+        "x": -45.6768474967737,
+        "y": -18.164122594476858,
+        "z": 25.289611687753876
+      }
+    },
+    {
+      "id": "L1_N120",
+      "layer": "Layer 1",
+      "neuron": 120,
+      "preferred_digit": 7,
+      "mean_activation": 0.5768159756436944,
+      "max_activation": 4.442368030548096,
+      "inactive": false,
+      "position": {
+        "x": 44.59081446621968,
+        "y": 34.65544993904458,
+        "z": 2.805778366039251
+      }
+    },
+    {
+      "id": "L1_N121",
+      "layer": "Layer 1",
+      "neuron": 121,
+      "preferred_digit": 9,
+      "mean_activation": 0.6549065724015236,
+      "max_activation": 4.421782493591309,
+      "inactive": false,
+      "position": {
+        "x": 74.63714158923685,
+        "y": -16.00059843119734,
+        "z": -1.6401797164154062
+      }
+    },
+    {
+      "id": "L1_N122",
+      "layer": "Layer 1",
+      "neuron": 122,
+      "preferred_digit": 0,
+      "mean_activation": 0.48154851455474273,
+      "max_activation": 6.19785737991333,
+      "inactive": false,
+      "position": {
+        "x": -23.511689406203857,
+        "y": 15.801569166508433,
+        "z": 56.373820271648086
+      }
+    },
+    {
+      "id": "L1_N123",
+      "layer": "Layer 1",
+      "neuron": 123,
+      "preferred_digit": 3,
+      "mean_activation": 0.5572436382062733,
+      "max_activation": 7.119718074798584,
+      "inactive": false,
+      "position": {
+        "x": -14.512234483910161,
+        "y": 46.03075312334311,
+        "z": 2.5693244573760086
+      }
+    },
+    {
+      "id": "L1_N124",
+      "layer": "Layer 1",
+      "neuron": 124,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": -3.1932000875102107,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L1_N125",
+      "layer": "Layer 1",
+      "neuron": 125,
+      "preferred_digit": 7,
+      "mean_activation": 0.5293129671830684,
+      "max_activation": 5.419449329376221,
+      "inactive": false,
+      "position": {
+        "x": 7.575001261025259,
+        "y": 16.498712083683134,
+        "z": 64.26285444378178
+      }
+    },
+    {
+      "id": "L1_N126",
+      "layer": "Layer 1",
+      "neuron": 126,
+      "preferred_digit": 8,
+      "mean_activation": 1.1920792013406754,
+      "max_activation": 6.62680196762085,
+      "inactive": false,
+      "position": {
+        "x": -42.07053581108828,
+        "y": 39.66452965252837,
+        "z": -21.698987331780042
+      }
+    },
+    {
+      "id": "L1_N127",
+      "layer": "Layer 1",
+      "neuron": 127,
+      "preferred_digit": 7,
+      "mean_activation": 1.2226024627685548,
+      "max_activation": 5.220770359039307,
+      "inactive": false,
+      "position": {
+        "x": 70.64303908777492,
+        "y": -13.268002514426568,
+        "z": -29.530101272577678
+      }
+    },
+    {
+      "id": "L2_N0",
+      "layer": "Layer 2",
+      "neuron": 0,
+      "preferred_digit": 0,
+      "mean_activation": 2.4159031093120573,
+      "max_activation": 13.553322792053223,
+      "inactive": false,
+      "position": {
+        "x": -66.8552833033595,
+        "y": -30.672870868201638,
+        "z": 38.62811750278773
+      }
+    },
+    {
+      "id": "L2_N1",
+      "layer": "Layer 2",
+      "neuron": 1,
+      "preferred_digit": 4,
+      "mean_activation": 1.2677172798663379,
+      "max_activation": 10.698558807373047,
+      "inactive": false,
+      "position": {
+        "x": 7.882955506643082,
+        "y": -76.14085932402016,
+        "z": -19.00220380768424
+      }
+    },
+    {
+      "id": "L2_N2",
+      "layer": "Layer 2",
+      "neuron": 2,
+      "preferred_digit": 3,
+      "mean_activation": 2.420907787978649,
+      "max_activation": 11.289976119995117,
+      "inactive": false,
+      "position": {
+        "x": -10.222009447490892,
+        "y": 60.74561101963116,
+        "z": 8.520552237955021
+      }
+    },
+    {
+      "id": "L2_N3",
+      "layer": "Layer 2",
+      "neuron": 3,
+      "preferred_digit": 1,
+      "mean_activation": 1.6984444044530391,
+      "max_activation": 8.373026847839355,
+      "inactive": false,
+      "position": {
+        "x": -2.220629154645658,
+        "y": -58.32537120367197,
+        "z": -65.46551178812949
+      }
+    },
+    {
+      "id": "L2_N4",
+      "layer": "Layer 2",
+      "neuron": 4,
+      "preferred_digit": 9,
+      "mean_activation": 1.4627827271819114,
+      "max_activation": 9.295677185058594,
+      "inactive": false,
+      "position": {
+        "x": 78.41718230555053,
+        "y": -39.829381734127445,
+        "z": -3.202254940894789
+      }
+    },
+    {
+      "id": "L2_N5",
+      "layer": "Layer 2",
+      "neuron": 5,
+      "preferred_digit": 2,
+      "mean_activation": 2.218405830487609,
+      "max_activation": 12.251343727111816,
+      "inactive": false,
+      "position": {
+        "x": -59.880978626960896,
+        "y": -14.524239305885953,
+        "z": -38.273430468678484
+      }
+    },
+    {
+      "id": "L2_N6",
+      "layer": "Layer 2",
+      "neuron": 6,
+      "preferred_digit": 8,
+      "mean_activation": 2.5261820584535597,
+      "max_activation": 11.428886413574219,
+      "inactive": false,
+      "position": {
+        "x": -17.420755331283072,
+        "y": -40.73458191843399,
+        "z": 5.641812503364375
+      }
+    },
+    {
+      "id": "L2_N7",
+      "layer": "Layer 2",
+      "neuron": 7,
+      "preferred_digit": 7,
+      "mean_activation": 2.4590294256806375,
+      "max_activation": 12.425968170166016,
+      "inactive": false,
+      "position": {
+        "x": 20.22563337947904,
+        "y": 54.397823998324796,
+        "z": 53.68926943710744
+      }
+    },
+    {
+      "id": "L2_N8",
+      "layer": "Layer 2",
+      "neuron": 8,
+      "preferred_digit": 6,
+      "mean_activation": 2.456562741100788,
+      "max_activation": 12.564162254333496,
+      "inactive": false,
+      "position": {
+        "x": -20.67998687403155,
+        "y": -53.62737858115755,
+        "z": -72.75230067567034
+      }
+    },
+    {
+      "id": "L2_N9",
+      "layer": "Layer 2",
+      "neuron": 9,
+      "preferred_digit": 0,
+      "mean_activation": 1.9413030091673136,
+      "max_activation": 10.801074981689453,
+      "inactive": false,
+      "position": {
+        "x": 49.32254597549242,
+        "y": 11.93042244192404,
+        "z": 75.16245415311836
+      }
+    },
+    {
+      "id": "L2_N10",
+      "layer": "Layer 2",
+      "neuron": 10,
+      "preferred_digit": 2,
+      "mean_activation": 1.2124130632728338,
+      "max_activation": 9.354660034179688,
+      "inactive": false,
+      "position": {
+        "x": -59.59832461480512,
+        "y": -9.900189735544755,
+        "z": -30.63684556005206
+      }
+    },
+    {
+      "id": "L2_N11",
+      "layer": "Layer 2",
+      "neuron": 11,
+      "preferred_digit": 2,
+      "mean_activation": 1.631384412944317,
+      "max_activation": 9.582070350646973,
+      "inactive": false,
+      "position": {
+        "x": -52.5734039622518,
+        "y": -1.0519315493864707,
+        "z": 23.809786352940293
+      }
+    },
+    {
+      "id": "L2_N12",
+      "layer": "Layer 2",
+      "neuron": 12,
+      "preferred_digit": 3,
+      "mean_activation": 3.366989804804325,
+      "max_activation": 15.257830619812012,
+      "inactive": false,
+      "position": {
+        "x": -21.425939968476126,
+        "y": 75.8081941209515,
+        "z": -30.600093645289185
+      }
+    },
+    {
+      "id": "L2_N13",
+      "layer": "Layer 2",
+      "neuron": 13,
+      "preferred_digit": 4,
+      "mean_activation": 1.9092746332287789,
+      "max_activation": 8.543668746948242,
+      "inactive": false,
+      "position": {
+        "x": 80.71591642285425,
+        "y": -20.90169520067194,
+        "z": 22.09009394467998
+      }
+    },
+    {
+      "id": "L2_N14",
+      "layer": "Layer 2",
+      "neuron": 14,
+      "preferred_digit": 3,
+      "mean_activation": 1.5026733314618468,
+      "max_activation": 9.774038314819336,
+      "inactive": false,
+      "position": {
+        "x": 5.087207966001491,
+        "y": 29.406943712418094,
+        "z": 1.2602790055231567
+      }
+    },
+    {
+      "id": "L2_N15",
+      "layer": "Layer 2",
+      "neuron": 15,
+      "preferred_digit": 0,
+      "mean_activation": 1.837597281485796,
+      "max_activation": 8.161136627197266,
+      "inactive": false,
+      "position": {
+        "x": 11.263254674152526,
+        "y": -62.22268179150027,
+        "z": 56.794732129970576
+      }
+    },
+    {
+      "id": "L2_N16",
+      "layer": "Layer 2",
+      "neuron": 16,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": 1.8067999124897893,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L2_N17",
+      "layer": "Layer 2",
+      "neuron": 17,
+      "preferred_digit": 9,
+      "mean_activation": 1.9581681579351424,
+      "max_activation": 7.363117218017578,
+      "inactive": false,
+      "position": {
+        "x": 81.65617563114444,
+        "y": -3.362985679489782,
+        "z": -22.333197742790663
+      }
+    },
+    {
+      "id": "L2_N18",
+      "layer": "Layer 2",
+      "neuron": 18,
+      "preferred_digit": 6,
+      "mean_activation": 1.5607736498117446,
+      "max_activation": 11.402411460876465,
+      "inactive": false,
+      "position": {
+        "x": 5.92456242089758,
+        "y": -79.21748074810482,
+        "z": -25.43469570715777
+      }
+    },
+    {
+      "id": "L2_N19",
+      "layer": "Layer 2",
+      "neuron": 19,
+      "preferred_digit": 5,
+      "mean_activation": 2.4914714604616166,
+      "max_activation": 10.55940055847168,
+      "inactive": false,
+      "position": {
+        "x": -37.0470982573688,
+        "y": -16.88867077378376,
+        "z": -10.621967374742603
+      }
+    },
+    {
+      "id": "L2_N20",
+      "layer": "Layer 2",
+      "neuron": 20,
+      "preferred_digit": 5,
+      "mean_activation": 2.717234421148896,
+      "max_activation": 14.700841903686523,
+      "inactive": false,
+      "position": {
+        "x": -32.52431717723217,
+        "y": 38.29066372068758,
+        "z": -14.02932402695054
+      }
+    },
+    {
+      "id": "L2_N21",
+      "layer": "Layer 2",
+      "neuron": 21,
+      "preferred_digit": 6,
+      "mean_activation": 1.6630686804652215,
+      "max_activation": 7.847747802734375,
+      "inactive": false,
+      "position": {
+        "x": 0.9003829298173176,
+        "y": -57.1604234080008,
+        "z": 13.575787500268383
+      }
+    },
+    {
+      "id": "L2_N22",
+      "layer": "Layer 2",
+      "neuron": 22,
+      "preferred_digit": 8,
+      "mean_activation": 2.176489716768265,
+      "max_activation": 8.349845886230469,
+      "inactive": false,
+      "position": {
+        "x": 7.264582583848878,
+        "y": 43.73789720413522,
+        "z": 23.400361780396988
+      }
+    },
+    {
+      "id": "L2_N23",
+      "layer": "Layer 2",
+      "neuron": 23,
+      "preferred_digit": 4,
+      "mean_activation": 1.6817682340741158,
+      "max_activation": 13.70623779296875,
+      "inactive": false,
+      "position": {
+        "x": 75.48483180518679,
+        "y": -5.802032752972934,
+        "z": 19.081481096524605
+      }
+    },
+    {
+      "id": "L2_N24",
+      "layer": "Layer 2",
+      "neuron": 24,
+      "preferred_digit": 7,
+      "mean_activation": 1.9755593627691268,
+      "max_activation": 10.436243057250977,
+      "inactive": false,
+      "position": {
+        "x": 45.9625654442004,
+        "y": 43.795365048068554,
+        "z": 27.834161208008155
+      }
+    },
+    {
+      "id": "L2_N25",
+      "layer": "Layer 2",
+      "neuron": 25,
+      "preferred_digit": 0,
+      "mean_activation": 1.0325989044096786,
+      "max_activation": 8.550365447998047,
+      "inactive": false,
+      "position": {
+        "x": 0.320867452582311,
+        "y": -68.69798542425106,
+        "z": 51.59083385311625
+      }
+    },
+    {
+      "id": "L2_N26",
+      "layer": "Layer 2",
+      "neuron": 26,
+      "preferred_digit": 2,
+      "mean_activation": 2.576737868785858,
+      "max_activation": 9.663105010986328,
+      "inactive": false,
+      "position": {
+        "x": -40.50607873785653,
+        "y": 29.674849890640253,
+        "z": 14.101039806837411
+      }
+    },
+    {
+      "id": "L2_N27",
+      "layer": "Layer 2",
+      "neuron": 27,
+      "preferred_digit": 0,
+      "mean_activation": 2.468668204545975,
+      "max_activation": 11.445959091186523,
+      "inactive": false,
+      "position": {
+        "x": -46.410160007572024,
+        "y": 8.101521619647288,
+        "z": 33.285847963013246
+      }
+    },
+    {
+      "id": "L2_N28",
+      "layer": "Layer 2",
+      "neuron": 28,
+      "preferred_digit": 8,
+      "mean_activation": 2.5797794967889787,
+      "max_activation": 9.489761352539062,
+      "inactive": false,
+      "position": {
+        "x": -38.09747188958733,
+        "y": 16.829538992672845,
+        "z": 43.242854363950514
+      }
+    },
+    {
+      "id": "L2_N29",
+      "layer": "Layer 2",
+      "neuron": 29,
+      "preferred_digit": 7,
+      "mean_activation": 1.385647851973772,
+      "max_activation": 9.444146156311035,
+      "inactive": false,
+      "position": {
+        "x": 27.42200551182813,
+        "y": 32.167463693450216,
+        "z": -0.836162702856695
+      }
+    },
+    {
+      "id": "L2_N30",
+      "layer": "Layer 2",
+      "neuron": 30,
+      "preferred_digit": 5,
+      "mean_activation": 2.6188430041074753,
+      "max_activation": 14.562726020812988,
+      "inactive": false,
+      "position": {
+        "x": -39.44632101150867,
+        "y": 31.888187438838607,
+        "z": 8.077636778235393
+      }
+    },
+    {
+      "id": "L2_N31",
+      "layer": "Layer 2",
+      "neuron": 31,
+      "preferred_digit": 7,
+      "mean_activation": 2.2547848373651505,
+      "max_activation": 9.535723686218262,
+      "inactive": false,
+      "position": {
+        "x": 57.71555696218679,
+        "y": 28.012442797346107,
+        "z": 56.994427784164436
+      }
+    },
+    {
+      "id": "L2_N32",
+      "layer": "Layer 2",
+      "neuron": 32,
+      "preferred_digit": 3,
+      "mean_activation": 2.074440413713455,
+      "max_activation": 10.99553108215332,
+      "inactive": false,
+      "position": {
+        "x": -54.339699725628606,
+        "y": 29.996203553307343,
+        "z": -28.854338076065993
+      }
+    },
+    {
+      "id": "L2_N33",
+      "layer": "Layer 2",
+      "neuron": 33,
+      "preferred_digit": 5,
+      "mean_activation": 1.9461842335760593,
+      "max_activation": 8.987908363342285,
+      "inactive": false,
+      "position": {
+        "x": -24.75102537075709,
+        "y": 54.49483170157817,
+        "z": 51.476724871037675
+      }
+    },
+    {
+      "id": "L2_N34",
+      "layer": "Layer 2",
+      "neuron": 34,
+      "preferred_digit": 1,
+      "mean_activation": 1.6143360196612775,
+      "max_activation": 9.22935676574707,
+      "inactive": false,
+      "position": {
+        "x": 61.88101011864406,
+        "y": -7.904519547143942,
+        "z": -42.21197080611773
+      }
+    },
+    {
+      "id": "L2_N35",
+      "layer": "Layer 2",
+      "neuron": 35,
+      "preferred_digit": 2,
+      "mean_activation": 1.72392580807209,
+      "max_activation": 9.240311622619629,
+      "inactive": false,
+      "position": {
+        "x": -6.129725628894107,
+        "y": -1.6060643500023406,
+        "z": -32.94947177817629
+      }
+    },
+    {
+      "id": "L2_N36",
+      "layer": "Layer 2",
+      "neuron": 36,
+      "preferred_digit": 2,
+      "mean_activation": 1.9525227040052413,
+      "max_activation": 9.688637733459473,
+      "inactive": false,
+      "position": {
+        "x": -28.954983144337458,
+        "y": 36.04554310296718,
+        "z": 33.74701440485144
+      }
+    },
+    {
+      "id": "L2_N37",
+      "layer": "Layer 2",
+      "neuron": 37,
+      "preferred_digit": 5,
+      "mean_activation": 1.227911864966154,
+      "max_activation": 7.760539531707764,
+      "inactive": false,
+      "position": {
+        "x": 38.35500656527693,
+        "y": 31.12154332943993,
+        "z": 32.94836150997844
+      }
+    },
+    {
+      "id": "L2_N38",
+      "layer": "Layer 2",
+      "neuron": 38,
+      "preferred_digit": 4,
+      "mean_activation": 1.6841504484415055,
+      "max_activation": 8.240774154663086,
+      "inactive": false,
+      "position": {
+        "x": 35.70216297098227,
+        "y": -34.59457220999223,
+        "z": -49.807724088194426
+      }
+    },
+    {
+      "id": "L2_N39",
+      "layer": "Layer 2",
+      "neuron": 39,
+      "preferred_digit": 9,
+      "mean_activation": 2.41926104426384,
+      "max_activation": 11.437854766845703,
+      "inactive": false,
+      "position": {
+        "x": 43.365470275208544,
+        "y": 54.11297178458547,
+        "z": -15.081297889840721
+      }
+    },
+    {
+      "id": "L2_N40",
+      "layer": "Layer 2",
+      "neuron": 40,
+      "preferred_digit": 3,
+      "mean_activation": 2.500685518234968,
+      "max_activation": 12.774101257324219,
+      "inactive": false,
+      "position": {
+        "x": 10.44608006930271,
+        "y": 73.86801281822703,
+        "z": -13.600072929133779
+      }
+    },
+    {
+      "id": "L2_N41",
+      "layer": "Layer 2",
+      "neuron": 41,
+      "preferred_digit": 7,
+      "mean_activation": 3.0458164125680924,
+      "max_activation": 10.572080612182617,
+      "inactive": false,
+      "position": {
+        "x": 63.94916175426255,
+        "y": 47.79872554777745,
+        "z": -37.66588492478371
+      }
+    },
+    {
+      "id": "L2_N42",
+      "layer": "Layer 2",
+      "neuron": 42,
+      "preferred_digit": 6,
+      "mean_activation": 2.1874891936779024,
+      "max_activation": 9.162572860717773,
+      "inactive": false,
+      "position": {
+        "x": -51.74373215287959,
+        "y": -49.53824366883355,
+        "z": -6.763939597011289
+      }
+    },
+    {
+      "id": "L2_N43",
+      "layer": "Layer 2",
+      "neuron": 43,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": 1.8067999124897893,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L2_N44",
+      "layer": "Layer 2",
+      "neuron": 44,
+      "preferred_digit": 0,
+      "mean_activation": 0.0,
+      "max_activation": 0.0,
+      "inactive": true,
+      "position": {
+        "x": 1.8067999124897893,
+        "y": -4.768004165624007,
+        "z": 0.04656878055361563
+      }
+    },
+    {
+      "id": "L2_N45",
+      "layer": "Layer 2",
+      "neuron": 45,
+      "preferred_digit": 7,
+      "mean_activation": 0.025718396491720343,
+      "max_activation": 2.834752321243286,
+      "inactive": false,
+      "position": {
+        "x": 12.069829490545622,
+        "y": -4.528231172609756,
+        "z": 10.584822833495684
+      }
+    },
+    {
+      "id": "L2_N46",
+      "layer": "Layer 2",
+      "neuron": 46,
+      "preferred_digit": 2,
+      "mean_activation": 4.170557117462158,
+      "max_activation": 18.360231399536133,
+      "inactive": false,
+      "position": {
+        "x": -39.38924913412227,
+        "y": 32.962015065044234,
+        "z": -58.00322172574073
+      }
+    },
+    {
+      "id": "L2_N47",
+      "layer": "Layer 2",
+      "neuron": 47,
+      "preferred_digit": 4,
+      "mean_activation": 1.6193192079663277,
+      "max_activation": 7.647433757781982,
+      "inactive": false,
+      "position": {
+        "x": 58.08774788487233,
+        "y": -33.92541725654346,
+        "z": 38.684139388555536
+      }
+    },
+    {
+      "id": "L2_N48",
+      "layer": "Layer 2",
+      "neuron": 48,
+      "preferred_digit": 0,
+      "mean_activation": 1.516040923446417,
+      "max_activation": 9.528826713562012,
+      "inactive": false,
+      "position": {
+        "x": 32.63255718305503,
+        "y": 4.183528946602929,
+        "z": 67.1674562138301
+      }
+    },
+    {
+      "id": "L2_N49",
+      "layer": "Layer 2",
+      "neuron": 49,
+      "preferred_digit": 0,
+      "mean_activation": 2.3817122295498847,
+      "max_activation": 12.734023094177246,
+      "inactive": false,
+      "position": {
+        "x": -47.15403037967212,
+        "y": -47.10859120009416,
+        "z": 30.288615678448053
+      }
+    },
+    {
+      "id": "L2_N50",
+      "layer": "Layer 2",
+      "neuron": 50,
+      "preferred_digit": 3,
+      "mean_activation": 2.6278023019433023,
+      "max_activation": 10.31239128112793,
+      "inactive": false,
+      "position": {
+        "x": -44.991300068151,
+        "y": 22.442860485015427,
+        "z": -58.243370785035516
+      }
+    },
+    {
+      "id": "L2_N51",
+      "layer": "Layer 2",
+      "neuron": 51,
+      "preferred_digit": 3,
+      "mean_activation": 0.5288549180142581,
+      "max_activation": 6.205597877502441,
+      "inactive": false,
+      "position": {
+        "x": -16.706982481384635,
+        "y": 47.69962896008761,
+        "z": 6.009598766162685
+      }
+    },
+    {
+      "id": "L2_N52",
+      "layer": "Layer 2",
+      "neuron": 52,
+      "preferred_digit": 4,
+      "mean_activation": 1.5299628622829915,
+      "max_activation": 8.627781867980957,
+      "inactive": false,
+      "position": {
+        "x": 48.06039332533533,
+        "y": -75.94149170005122,
+        "z": 1.9514719106770555
+      }
+    },
+    {
+      "id": "L2_N53",
+      "layer": "Layer 2",
+      "neuron": 53,
+      "preferred_digit": 2,
+      "mean_activation": 0.7604856301099062,
+      "max_activation": 7.561182022094727,
+      "inactive": false,
+      "position": {
+        "x": 13.59137750389518,
+        "y": 13.011436406091478,
+        "z": -11.085607548668179
+      }
+    },
+    {
+      "id": "L2_N54",
+      "layer": "Layer 2",
+      "neuron": 54,
+      "preferred_digit": 9,
+      "mean_activation": 3.130461250990629,
+      "max_activation": 12.03442668914795,
+      "inactive": false,
+      "position": {
+        "x": 63.044710792590415,
+        "y": 46.16441306860948,
+        "z": -31.367726566190466
+      }
+    },
+    {
+      "id": "L2_N55",
+      "layer": "Layer 2",
+      "neuron": 55,
+      "preferred_digit": 5,
+      "mean_activation": 1.5672891984693706,
+      "max_activation": 9.259876251220703,
+      "inactive": false,
+      "position": {
+        "x": -48.38885928374946,
+        "y": -21.529599748017443,
+        "z": -15.00503785069358
+      }
+    },
+    {
+      "id": "L2_N56",
+      "layer": "Layer 2",
+      "neuron": 56,
+      "preferred_digit": 6,
+      "mean_activation": 1.2690346691757441,
+      "max_activation": 8.089503288269043,
+      "inactive": false,
+      "position": {
+        "x": 6.6014474817759545,
+        "y": -65.52750688247862,
+        "z": -17.012652694242632
+      }
+    },
+    {
+      "id": "L2_N57",
+      "layer": "Layer 2",
+      "neuron": 57,
+      "preferred_digit": 5,
+      "mean_activation": 2.2365357000380754,
+      "max_activation": 10.202303886413574,
+      "inactive": false,
+      "position": {
+        "x": -3.1137089310904376,
+        "y": 3.49935894925018,
+        "z": -17.02256807409829
+      }
+    },
+    {
+      "id": "L2_N58",
+      "layer": "Layer 2",
+      "neuron": 58,
+      "preferred_digit": 9,
+      "mean_activation": 3.60468303412199,
+      "max_activation": 11.614015579223633,
+      "inactive": false,
+      "position": {
+        "x": 58.215039645949005,
+        "y": 44.848488390782876,
+        "z": -34.18949334454604
+      }
+    },
+    {
+      "id": "L2_N59",
+      "layer": "Layer 2",
+      "neuron": 59,
+      "preferred_digit": 3,
+      "mean_activation": 3.1261079132556917,
+      "max_activation": 10.520530700683594,
+      "inactive": false,
+      "position": {
+        "x": -24.253989503201705,
+        "y": 53.6893257546578,
+        "z": 2.8702268899138597
+      }
+    },
+    {
+      "id": "L2_N60",
+      "layer": "Layer 2",
+      "neuron": 60,
+      "preferred_digit": 4,
+      "mean_activation": 1.0097177208401262,
+      "max_activation": 9.119288444519043,
+      "inactive": false,
+      "position": {
+        "x": 47.56979974721687,
+        "y": -23.089593989183104,
+        "z": -11.903928384379068
+      }
+    },
+    {
+      "id": "L2_N61",
+      "layer": "Layer 2",
+      "neuron": 61,
+      "preferred_digit": 6,
+      "mean_activation": 1.2538734281435608,
+      "max_activation": 10.22089672088623,
+      "inactive": false,
+      "position": {
+        "x": -36.34685652683655,
+        "y": -62.46437751530051,
+        "z": 11.054223163461488
+      }
+    },
+    {
+      "id": "L2_N62",
+      "layer": "Layer 2",
+      "neuron": 62,
+      "preferred_digit": 7,
+      "mean_activation": 2.032187331467867,
+      "max_activation": 8.488354682922363,
+      "inactive": false,
+      "position": {
+        "x": 33.68489395099603,
+        "y": 48.147397603646,
+        "z": -31.31646834656211
+      }
+    },
+    {
+      "id": "L2_N63",
+      "layer": "Layer 2",
+      "neuron": 63,
+      "preferred_digit": 0,
+      "mean_activation": 1.4156029671430588,
+      "max_activation": 13.63270378112793,
+      "inactive": false,
+      "position": {
+        "x": -48.4619080530144,
+        "y": -13.342326263762818,
+        "z": 54.1829144548056
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "L1_N3",
+      "target": "L1_N93",
+      "correlation": 0.7372676769557872
+    },
+    {
+      "source": "L1_N4",
+      "target": "L1_N23",
+      "correlation": 0.8206416551473059
+    },
+    {
+      "source": "L1_N7",
+      "target": "L1_N36",
+      "correlation": 0.7146529210969297
+    },
+    {
+      "source": "L1_N8",
+      "target": "L1_N37",
+      "correlation": 0.7969331231248677
+    },
+    {
+      "source": "L1_N10",
+      "target": "L1_N44",
+      "correlation": 0.7744483754418842
+    },
+    {
+      "source": "L1_N10",
+      "target": "L1_N62",
+      "correlation": 0.7936747255030213
+    },
+    {
+      "source": "L1_N10",
+      "target": "L1_N116",
+      "correlation": 0.7644994437097615
+    },
+    {
+      "source": "L1_N11",
+      "target": "L1_N99",
+      "correlation": 0.7446298566923821
+    },
+    {
+      "source": "L1_N13",
+      "target": "L1_N83",
+      "correlation": 0.7672042438896342
+    },
+    {
+      "source": "L1_N14",
+      "target": "L1_N17",
+      "correlation": 0.7629575106265325
+    },
+    {
+      "source": "L1_N14",
+      "target": "L1_N31",
+      "correlation": 0.7591984837890455
+    },
+    {
+      "source": "L1_N18",
+      "target": "L1_N24",
+      "correlation": 0.7832038448195864
+    },
+    {
+      "source": "L1_N25",
+      "target": "L1_N97",
+      "correlation": 0.7897405823522704
+    },
+    {
+      "source": "L1_N25",
+      "target": "L1_N121",
+      "correlation": 0.753752397415595
+    },
+    {
+      "source": "L1_N31",
+      "target": "L1_N71",
+      "correlation": 0.8769642959451582
+    },
+    {
+      "source": "L1_N31",
+      "target": "L1_N117",
+      "correlation": 0.7776306639197051
+    },
+    {
+      "source": "L1_N31",
+      "target": "L1_N126",
+      "correlation": 0.7712711802011715
+    },
+    {
+      "source": "L1_N33",
+      "target": "L1_N127",
+      "correlation": 0.7720457842455761
+    },
+    {
+      "source": "L1_N36",
+      "target": "L1_N42",
+      "correlation": 0.7598764008885954
+    },
+    {
+      "source": "L1_N36",
+      "target": "L1_N72",
+      "correlation": 0.7097085485585758
+    },
+    {
+      "source": "L1_N40",
+      "target": "L1_N54",
+      "correlation": 0.7468114824411155
+    },
+    {
+      "source": "L1_N42",
+      "target": "L1_N49",
+      "correlation": 0.7517374526674977
+    },
+    {
+      "source": "L1_N44",
+      "target": "L1_N62",
+      "correlation": 0.7061923195511054
+    },
+    {
+      "source": "L1_N69",
+      "target": "L1_N109",
+      "correlation": 0.7082608089556539
+    },
+    {
+      "source": "L1_N71",
+      "target": "L1_N117",
+      "correlation": 0.7680708163683371
+    },
+    {
+      "source": "L1_N71",
+      "target": "L1_N126",
+      "correlation": 0.7258022385107824
+    },
+    {
+      "source": "L1_N74",
+      "target": "L1_N121",
+      "correlation": 0.7290577402058808
+    },
+    {
+      "source": "L1_N82",
+      "target": "L1_N99",
+      "correlation": 0.8090899780977795
+    },
+    {
+      "source": "L1_N89",
+      "target": "L1_N113",
+      "correlation": 0.7226341947986248
+    },
+    {
+      "source": "L1_N97",
+      "target": "L1_N121",
+      "correlation": 0.7209916338903454
+    },
+    {
+      "source": "L1_N109",
+      "target": "L1_N120",
+      "correlation": 0.7280169678036861
+    },
+    {
+      "source": "L2_N1",
+      "target": "L2_N18",
+      "correlation": 0.7214898052383267
+    },
+    {
+      "source": "L2_N2",
+      "target": "L2_N30",
+      "correlation": 0.7065692552006708
+    },
+    {
+      "source": "L2_N2",
+      "target": "L2_N39",
+      "correlation": 0.7221827810166459
+    },
+    {
+      "source": "L2_N3",
+      "target": "L2_N8",
+      "correlation": 0.8190098348942548
+    },
+    {
+      "source": "L2_N4",
+      "target": "L2_N17",
+      "correlation": 0.7043480798471964
+    },
+    {
+      "source": "L2_N4",
+      "target": "L2_N52",
+      "correlation": 0.7562199079737291
+    },
+    {
+      "source": "L2_N5",
+      "target": "L2_N10",
+      "correlation": 0.7598964975786761
+    },
+    {
+      "source": "L2_N5",
+      "target": "L2_N46",
+      "correlation": 0.7508365035652775
+    },
+    {
+      "source": "L2_N7",
+      "target": "L2_N24",
+      "correlation": 0.7849555025267955
+    },
+    {
+      "source": "L2_N9",
+      "target": "L2_N31",
+      "correlation": 0.794883350571744
+    },
+    {
+      "source": "L2_N9",
+      "target": "L2_N48",
+      "correlation": 0.7232106708675351
+    },
+    {
+      "source": "L2_N11",
+      "target": "L2_N26",
+      "correlation": 0.8076160619457442
+    },
+    {
+      "source": "L2_N11",
+      "target": "L2_N36",
+      "correlation": 0.81125926940205
+    },
+    {
+      "source": "L2_N11",
+      "target": "L2_N63",
+      "correlation": 0.7246097964586269
+    },
+    {
+      "source": "L2_N12",
+      "target": "L2_N62",
+      "correlation": 0.7048263588336171
+    },
+    {
+      "source": "L2_N13",
+      "target": "L2_N47",
+      "correlation": 0.8631142654258918
+    },
+    {
+      "source": "L2_N14",
+      "target": "L2_N20",
+      "correlation": 0.8010431113479676
+    },
+    {
+      "source": "L2_N14",
+      "target": "L2_N51",
+      "correlation": 0.7967935407966574
+    },
+    {
+      "source": "L2_N14",
+      "target": "L2_N57",
+      "correlation": 0.7656163859395063
+    },
+    {
+      "source": "L2_N15",
+      "target": "L2_N25",
+      "correlation": 0.7396735142495378
+    },
+    {
+      "source": "L2_N18",
+      "target": "L2_N56",
+      "correlation": 0.7026300866334302
+    },
+    {
+      "source": "L2_N19",
+      "target": "L2_N55",
+      "correlation": 0.8209537525739765
+    },
+    {
+      "source": "L2_N20",
+      "target": "L2_N30",
+      "correlation": 0.783018927124118
+    },
+    {
+      "source": "L2_N20",
+      "target": "L2_N32",
+      "correlation": 0.7786841484635237
+    },
+    {
+      "source": "L2_N20",
+      "target": "L2_N50",
+      "correlation": 0.7108128362978049
+    },
+    {
+      "source": "L2_N20",
+      "target": "L2_N51",
+      "correlation": 0.7414696456810131
+    },
+    {
+      "source": "L2_N20",
+      "target": "L2_N57",
+      "correlation": 0.7359362758167862
+    },
+    {
+      "source": "L2_N21",
+      "target": "L2_N56",
+      "correlation": 0.7084297173322296
+    },
+    {
+      "source": "L2_N26",
+      "target": "L2_N36",
+      "correlation": 0.7296352080632862
+    },
+    {
+      "source": "L2_N28",
+      "target": "L2_N30",
+      "correlation": 0.7538467530213738
+    },
+    {
+      "source": "L2_N32",
+      "target": "L2_N50",
+      "correlation": 0.7920301052289044
+    },
+    {
+      "source": "L2_N36",
+      "target": "L2_N63",
+      "correlation": 0.7172689595090463
+    },
+    {
+      "source": "L2_N39",
+      "target": "L2_N54",
+      "correlation": 0.827390379584952
+    },
+    {
+      "source": "L2_N39",
+      "target": "L2_N58",
+      "correlation": 0.7965142920963978
+    },
+    {
+      "source": "L2_N40",
+      "target": "L2_N51",
+      "correlation": 0.7462753087136025
+    },
+    {
+      "source": "L2_N41",
+      "target": "L2_N54",
+      "correlation": 0.8305867184891981
+    },
+    {
+      "source": "L2_N41",
+      "target": "L2_N58",
+      "correlation": 0.7730853912596326
+    },
+    {
+      "source": "L2_N41",
+      "target": "L2_N62",
+      "correlation": 0.7327233267097716
+    },
+    {
+      "source": "L2_N42",
+      "target": "L2_N49",
+      "correlation": 0.7294936375406932
+    },
+    {
+      "source": "L2_N49",
+      "target": "L2_N61",
+      "correlation": 0.7277262070950143
+    },
+    {
+      "source": "L2_N54",
+      "target": "L2_N58",
+      "correlation": 0.7758751832351413
+    }
+  ]
+}
